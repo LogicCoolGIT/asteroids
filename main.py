@@ -9,10 +9,10 @@ def main():
         for event in pygame.event.get():
             pass
         screen.fill("black")
+        pygame.display.flip()
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 return
-        pygame.display.flip()
     print(f"Starting Asteroids with pygame version: {pygame.version.ver} Screen width: {SCREEN_WIDTH} Screen height: {SCREEN_HEIGHT}")
 
 if __name__ == "__main__":
